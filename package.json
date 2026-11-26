@@ -1,6 +1,6 @@
 {
   "name": "againly",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Retry async functions with exponential backoff, jitter, per-attempt timeouts that abort, a total time budget and AbortSignal. Typed errors, ESM + CommonJS, zero dependencies.",
   "keywords": [
     "retry",
